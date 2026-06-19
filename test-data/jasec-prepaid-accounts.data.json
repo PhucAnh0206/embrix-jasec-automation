@@ -1,0 +1,150 @@
+[
+  {
+    "label": "1a Prueba",
+    "accountInfo": {
+      "accountCategory": "PREPAID",
+      "customerSegment": "B2C",
+      "customerId": "TEST_ID-001",
+      "legalEntity": "Jasec",
+      "accountType": "RESIDENTIAL",
+      "currency": "CRC"
+    },
+    "contact": {
+      "firstName": "Carlos",
+      "lastName": "Garcia",
+      "email": "carlos.garcia@correo.com",
+      "useAsBilling": true
+    },
+    "address": {
+      "street": "Colon 111",
+      "country": "Costa Rica",
+      "state": "Cartago",
+      "city": "Cartago",
+      "postalCode": "30101",
+      "useAsBilling": true
+    },
+    "paymentProfile": {
+      "paymentMethod": "CHECK",
+      "paymentTerm": "NET_30"
+    },
+    "billingProfile": {
+      "billingDom": 1
+    },
+    "meter": {
+      "provisioningId": "002100",
+      "lecturaInicialKwh": "12300"
+    },
+    "bundleId": "B-100000-E"
+  },
+  {
+    "label": "2a Prueba",
+    "accountInfo": {
+      "accountCategory": "PREPAID",
+      "customerSegment": "B2C",
+      "customerId": "TEST_ID-002",
+      "legalEntity": "Jasec",
+      "accountType": "RESIDENTIAL",
+      "currency": "CRC"
+    },
+    "contact": {
+      "firstName": "Cuenta",
+      "lastName": "Prueba2",
+      "email": "c.prueba2@correo.com",
+      "useAsBilling": true
+    },
+    "address": {
+      "street": "Colon 112",
+      "country": "Costa Rica",
+      "state": "Cartago",
+      "city": "Cartago",
+      "postalCode": "30101",
+      "useAsBilling": true
+    },
+    "paymentProfile": {
+      "paymentMethod": "CHECK",
+      "paymentTerm": "NET_30"
+    },
+    "billingProfile": {
+      "billingDom": 1
+    },
+    "meter": {
+      "provisioningId": "002101",
+      "lecturaInicialKwh": "13000"
+    },
+    "bundleId": "B-100000-E"
+  },
+  {
+    "label": "3a Prueba",
+    "accountInfo": {
+      "accountCategory": "PREPAID",
+      "customerSegment": "B2C",
+      "customerId": "TEST_ID-003",
+      "legalEntity": "Jasec",
+      "accountType": "RESIDENTIAL",
+      "currency": "CRC"
+    },
+    "contact": {
+      "firstName": "Cuenta",
+      "lastName": "Prueba3",
+      "email": "c.prueba3@correo.com",
+      "useAsBilling": true
+    },
+    "address": {
+      "street": "Colon 113",
+      "country": "Costa Rica",
+      "state": "Cartago",
+      "city": "Cartago",
+      "postalCode": "30101",
+      "useAsBilling": true
+    },
+    "paymentProfile": {
+      "paymentMethod": "CHECK",
+      "paymentTerm": "NET_30"
+    },
+    "billingProfile": {
+      "billingDom": 1
+    },
+    "meter": {
+      "provisioningId": "002102",
+      "lecturaInicialKwh": "14000"
+    },
+    "bundleId": "B-100000-E"
+  },
+  {
+    "label": "4a Prueba",
+    "accountInfo": {
+      "accountCategory": "PREPAID",
+      "customerSegment": "B2C",
+      "customerId": "TEST_ID-004",
+      "legalEntity": "Jasec",
+      "accountType": "RESIDENTIAL",
+      "currency": "CRC"
+    },
+    "contact": {
+      "firstName": "Cuenta",
+      "lastName": "Prueba4",
+      "email": "c.prueba4@correo.com",
+      "useAsBilling": true
+    },
+    "address": {
+      "street": "Colon 114",
+      "country": "Costa Rica",
+      "state": "Cartago",
+      "city": "Cartago",
+      "postalCode": "30101",
+      "useAsBilling": true
+    },
+    "paymentProfile": {
+      "paymentMethod": "CHECK",
+      "paymentTerm": "NET_30"
+    },
+    "billingProfile": {
+      "billingDom": 1
+    },
+    "meter": {
+      "provisioningId": "002103",
+      "lecturaInicialKwh": "15000"
+    },
+    "bundleId": "B-100000-E"
+  }
+]
